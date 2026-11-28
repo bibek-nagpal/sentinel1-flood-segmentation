@@ -1,0 +1,209 @@
+{
+  "schema_version": "1.0",
+  "generated_by": "Task-I automated selection pipeline (CS F425 Deep Learning course project)",
+  "state": "Assam",
+  "country": "India",
+  "product_requirements": {
+    "mission": "SENTINEL-1",
+    "product_type": "IW_GRDH_1S-COG",
+    "handout_label": "Sentinel-1 C-SAR Level-1 GRD COG",
+    "polarisation": "VV+VH (VV&VH, product identifier token '1SDV')",
+    "online_availability": "Immediate (Online == true)",
+    "aoi_source": "Instructor-provided district boundary shapefiles (provided_files/*.zip)"
+  },
+  "before_flood_target_date": "2026-05-15",
+  "districts": [
+    {
+      "district": "Golaghat",
+      "status": "active",
+      "shapefile_zip": "provided_files/GOLAGHAT_ASSAM.zip",
+      "lgd_district_code": 288,
+      "aoi_area_km2": 3225.0,
+      "relative_orbit_used": 143,
+      "orbit_direction": "ASCENDING",
+      "before": {
+        "acquisition_date": "2026-05-09",
+        "acquisition_start_utc": "2026-05-09T11:48:51.143984Z",
+        "acquisition_start_ist": "2026-05-09T17:18:51+05:30",
+        "platform": "Sentinel-1A",
+        "product_name": "S1A_IW_GRDH_1SDV_20260509T114851_20260509T114916_064440_081D96_F4BF_COG.SAFE",
+        "product_id": "fd9612fb-604a-4e90-a5f3-fddf40f6254b",
+        "content_length_bytes": 1273586987,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "days_from_target": -6,
+        "note": "Reused from disk: this is the same orbit-143 scene originally downloaded for Biswanath, and it covers Golaghat at 100%. Not re-downloaded.",
+        "dry_condition_evidence": "ASDMA/DRIMS Daily Flood Report 09-05-2026: Golaghat is absent from the affected-district list; zero flood-affected districts in Assam statewide and no river above danger level."
+      },
+      "after": {
+        "acquisition_date": "2026-08-08",
+        "acquisition_start_utc": "2026-08-08T11:48:10.766958Z",
+        "acquisition_start_ist": "2026-08-08T17:18:10+05:30",
+        "platform": "Sentinel-1D",
+        "product_name": "S1D_IW_GRDH_1SDV_20260808T114810_20260808T114835_004034_00756A_63EF_COG.SAFE",
+        "product_id": "39948b16-77a8-4ee2-ae44-0db7ccec77ff",
+        "content_length_bytes": 1287409802,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "flood_peak_date": "2026-08-10",
+        "days_from_peak": -2,
+        "flood_justification": "ASDMA/DRIMS Daily Flood Report 08-08-2026 records Golaghat at 61,735 people affected (M 29,237 / F 27,047 / Ch 5,451) and 1,908.21 ha of crop submerged, with ALL SIX revenue circles affected (Bokakhat 32,026; Khumtai 14,025; Dergaon 10,179; Morongi 3,752; Golaghat 1,714; Sarupathar 39). That is 87% of the district's seasonal maximum of 71,061 two days later on 10-08-2026, inside a four-day plateau (8-11 Aug) that stayed above 61,000. On the same date the 08:00 CWC bulletin placed the Dhansiri (South) above danger level at BOTH of its in-district gauges, Golaghat and Numaligarh. The acquisition is therefore squarely within peak flooding, as the handout requires. Across the season Golaghat recorded 36 flood-days and 876,022 person-days of impact.",
+        "impact_on_acquisition_date": {
+          "population_affected": 61735,
+          "crop_area_submerged_ha": 1908.21,
+          "revenue_circles_affected": 6,
+          "revenue_circle_detail": "Bokakhat 32,026; Khumtai 14,025; Dergaon 10,179; Morongi 3,752; Golaghat 1,714; Sarupathar 39",
+          "rivers_above_danger_level": "Dhansiri (S) at Golaghat AND Dhansiri (S) at Numaligarh - both gauges inside the district"
+        }
+      },
+      "boundary_source": "Instructor-supplied official shapefile (GOLAGHAT_ASSAM.zip, added 2026-09-16). The public proxy polygon used during candidate evaluation has been replaced everywhere.",
+      "student": {
+        "name": "Bibek Nagpal",
+        "id": "2022A4TS0422P"
+      }
+    },
+    {
+      "district": "Darrang",
+      "shapefile_zip": "provided_files/DARRANG_ASSAM.zip",
+      "lgd_district_code": 283,
+      "aoi_area_km2": 1583.4,
+      "relative_orbit_used": 41,
+      "orbit_direction": "ASCENDING",
+      "before": {
+        "acquisition_date": "2026-05-14",
+        "acquisition_start_utc": "2026-05-14T11:56:58.147434Z",
+        "acquisition_start_ist": "2026-05-14T17:26:58+05:30",
+        "platform": "Sentinel-1A",
+        "product_name": "S1A_IW_GRDH_1SDV_20260514T115658_20260514T115723_064513_08201D_3890_COG.SAFE",
+        "product_id": "f083e75d-3948-462b-9746-5a01eda6dda7",
+        "content_length_bytes": 1263393175,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "days_from_target": -1,
+        "dry_condition_evidence": "ASDMA/DRIMS Daily Flood Report 14-05-2026: zero flood-affected districts in Assam; no river above danger level."
+      },
+      "after": {
+        "acquisition_date": "2026-08-13",
+        "acquisition_start_utc": "2026-08-13T11:56:18.326251Z",
+        "acquisition_start_ist": "2026-08-13T17:26:18+05:30",
+        "platform": "Sentinel-1D",
+        "product_name": "S1D_IW_GRDH_1SDV_20260813T115618_20260813T115643_004107_0077F7_F495_COG.SAFE",
+        "product_id": "1daf39ed-cbe4-4474-875b-e40e6aaea265",
+        "content_length_bytes": 1276393284,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "flood_peak_date": "2026-08-05",
+        "days_from_peak": 8,
+        "flood_justification": "Darrang's 2026 flood peak was 05-08-2026 (DRIMS: 3,613 people affected, 792 ha crop; Dalgaon 2,828 + Mangaldoi 785 revenue circles), triggered by the Noa river embankment breach at Bengabari/Outala, Mangaldoi on 05-08-2026. Flooding persisted through 13-08-2026 (DRIMS still reports 95 ha crop submerged in Darrang). No Sentinel-1 acquisition covering the Darrang AOI exists between 03-08-2026 (two days BEFORE the breach) and 13-08-2026; the 08-08-2026 pass (relative orbit 150) has 0% overlap with the district. 13-08-2026 is therefore the first Sentinel-1 acquisition after the flood event, consistent with the handout's worked example (flood 20-28 July -> After image 30 July).",
+        "known_limitation": "Acquisition is 8 days after peak; inundation signal will be weaker than at peak. This is a hard constraint of the Sentinel-1 orbit calendar, not a selection choice.",
+        "impact_on_acquisition_date": {
+          "population_affected": 0,
+          "crop_area_submerged_ha": 95.0,
+          "note": "Population impact had receded but 95 ha of crop remained submerged on the acquisition date."
+        }
+      },
+      "status": "active",
+      "student": {
+        "name": "Amey Gupta",
+        "id": "2024B4PS0973P"
+      }
+    },
+    {
+      "district": "Biswanath",
+      "shapefile_zip": "provided_files/BISWANATH_ASSAM.zip",
+      "lgd_district_code": 705,
+      "aoi_area_km2": 2220.11,
+      "relative_orbit_used": 143,
+      "orbit_direction": "ASCENDING",
+      "before": {
+        "acquisition_date": "2026-05-09",
+        "acquisition_start_utc": "2026-05-09T11:48:51.143984Z",
+        "acquisition_start_ist": "2026-05-09T17:18:51+05:30",
+        "platform": "Sentinel-1A",
+        "product_name": "S1A_IW_GRDH_1SDV_20260509T114851_20260509T114916_064440_081D96_F4BF_COG.SAFE",
+        "product_id": "fd9612fb-604a-4e90-a5f3-fddf40f6254b",
+        "content_length_bytes": 1273586987,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "days_from_target": -6,
+        "dry_condition_evidence": "ASDMA/DRIMS Daily Flood Report 09-05-2026: zero flood-affected districts in Assam; no river above danger level."
+      },
+      "after": {
+        "acquisition_date": "2026-09-01",
+        "acquisition_start_utc": "2026-09-01T11:48:11.819351Z",
+        "acquisition_start_ist": "2026-09-01T17:18:11+05:30",
+        "platform": "Sentinel-1D",
+        "product_name": "S1D_IW_GRDH_1SDV_20260901T114811_20260901T114836_004384_0081A5_7F46_COG.SAFE",
+        "product_id": "2e3f4718-af69-4ca6-bce1-70d10e6c8457",
+        "content_length_bytes": 1292687728,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "flood_peak_date": "2026-09-01",
+        "days_from_peak": 0,
+        "flood_justification": "ASDMA/DRIMS Daily Flood Report 01-09-2026 records Biswanath's highest flood-affected population of the 2026 season: 11,921 people (M 5,465 / F 4,539 / Ch 1,917) and 326.603 ha crop area submerged, across the Gohpur (5,121) and Halem (6,800) revenue circles. The Sentinel-1 acquisition falls on that same calendar day (17:18 IST), i.e. during peak inundation."
+      },
+      "status": "archived",
+      "status_note": "Replaced by Golaghat on 2026-09-16 after the image-level suitability gate. Its 1 September acquisition fell on a day when the water surface was wind-roughened across the whole orbit-143 swath: only 21% of known dry-season water remained detectable in VV and the two polarisations disagreed in sign. Its flood episode (31 Aug - 5 Sep) is covered by exactly one orbit-143 pass, so the defect was unfixable by re-dating. Retained under archive/ for provenance only - NOT part of the submission. See DECISIONS.md D-009 and D-011."
+    },
+    {
+      "district": "Morigaon",
+      "shapefile_zip": "provided_files/MARIGAON_ASSAM.zip",
+      "shapefile_spelling": "MARIGAON (instructor file); official/LGD spelling is MORIGAON",
+      "lgd_district_code": 296,
+      "aoi_area_km2": 1511.11,
+      "relative_orbit_used": 41,
+      "orbit_direction": "ASCENDING",
+      "before": {
+        "acquisition_date": "2026-05-14",
+        "acquisition_start_utc": "2026-05-14T11:56:58.147434Z",
+        "acquisition_start_ist": "2026-05-14T17:26:58+05:30",
+        "platform": "Sentinel-1A",
+        "product_name": "S1A_IW_GRDH_1SDV_20260514T115658_20260514T115723_064513_08201D_3890_COG.SAFE",
+        "product_id": "f083e75d-3948-462b-9746-5a01eda6dda7",
+        "content_length_bytes": 1263393175,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "days_from_target": -1,
+        "note": "Same Sentinel-1 scene covers both Darrang and Morigaon at 100%.",
+        "dry_condition_evidence": "ASDMA/DRIMS Daily Flood Report 14-05-2026: zero flood-affected districts in Assam; no river above danger level."
+      },
+      "after": {
+        "acquisition_date": "2026-09-06",
+        "acquisition_start_utc": "2026-09-06T11:56:19.157640Z",
+        "acquisition_start_ist": "2026-09-06T17:26:19+05:30",
+        "platform": "Sentinel-1D",
+        "product_name": "S1D_IW_GRDH_1SDV_20260906T115619_20260906T115644_004457_008430_6F87_COG.SAFE",
+        "product_id": "7e304329-dcdc-4450-ba88-7b23e960b142",
+        "content_length_bytes": 1273734415,
+        "aoi_coverage_fraction": 1.0,
+        "n_products_required": 1,
+        "flood_peak_date": "2026-08-10",
+        "days_from_peak": 27,
+        "status": "DEFERRED - selection retained, not being downloaded",
+        "flood_justification": "Morigaon experienced NO significant flooding in 2026. Across the full 01-05-2026 to 13-09-2026 ASDMA/DRIMS daily record, Morigaon's flood-affected population was 0 on every single day. The only recorded impact is crop-area submergence in the Mikirbheta revenue circle: a single-day 116 ha entry on 10-08-2026, and a sustained minor episode of 13-44.5 ha from 29-08-2026 to 08-09-2026. The 06-09-2026 acquisition falls inside that sustained episode (20 ha submerged that day) and Morigaon was named among the seven flood-affected districts in national reporting on 03-09-2026.",
+        "known_limitation": "The inundated area (20 ha) is ~0.001% of the district (1,511 km2) and is confined to Mikirbheta revenue circle. This Before/After pair will contain essentially no detectable flood signal and is of limited value for Tasks II-IV. See DECISIONS.md D-006 and the escalation in PROJECT_STATE.md."
+      },
+      "status": "archived",
+      "status_note": "Deferred on 2026-09-14 and finally set aside: Morigaon recorded zero flood-affected population on every day of the 2026 season. Retained for provenance only - NOT part of the submission. See DECISIONS.md D-006."
+    }
+  ],
+  "final_submission_districts": [
+    "Golaghat",
+    "Darrang"
+  ],
+  "team": {
+    "team_no": "3",
+    "members": [
+      {
+        "id": "2022A4TS0422P",
+        "name": "Bibek Nagpal",
+        "district": "Golaghat"
+      },
+      {
+        "id": "2024B4PS0973P",
+        "name": "Amey Gupta",
+        "district": "Darrang"
+      }
+    ]
+  }
+}

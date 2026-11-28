@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials (CDSE login for the Task I download scripts)
+.env
+
+# Data and outputs (not distributed in this repository)
+Dataset_I/
+Dataset-I/
+Dataset_II/
+*.zip
+*.SAFE/
+*.tif
+*.tiff
+*.dim
+*.data/
+outputs/
+model*_outputs/
+model*_test_output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
